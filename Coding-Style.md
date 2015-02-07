@@ -1,4 +1,4 @@
-# FRC Team 147 Coding Standard
+# FRC Team 174 Coding Standard
 
 ## Function Names
 * Function names shall be named in lower camel case - Ex. controlShooter
