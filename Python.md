@@ -31,6 +31,11 @@ The more old-school way to do this, is to download the source code, and use the 
 
 ## Python Tools
 
+### PyDev
+PyDev is an Eclipse plugin that does syntax highlighting, auto-completion and all that other good IDE stuff for python.  Their instructions are here, if you need more help, let me know.  
+On the website scroll down to “Installing with the update site” and follow the instructions there.
+http://www.pydev.org/manual_101_install.html 
+
 ### numpy
 numpy is a numeric processing engine that works very similar to MATLAB under the hood.  It is very fast and efficient at matrix multiplication and doing some array manipulation.  This is required for matplotlib to work, and if you follow those instructions you should get this as well.
 
