@@ -1,19 +1,9 @@
 # Django
 
-## Tools Overview and Installation Instructions
-### Python
-We will try using python for the website.  Python is a sick language to play around with anyway, so it is good to have, and it is what our plotting tools use.
+Before you go too deep into the Django world, make sure you check out the general python stuff we have over at the [Python](https://github.com/ArcticWarriors/snobot2015/wiki/Django) page
 
-Go to https://www.python.org/downloads/
-Download the latest stable version of 2.7
-It should have simple installation instructions
 
-### PyDev
-PyDev is an Eclipse plugin that does syntax highlighting, auto-completion and all that other good IDE stuff for python.  Their instructions are here, if you need more help, let me know.  
-On the website scroll down to “Installing with the update site” and follow the instructions there.
-http://www.pydev.org/manual_101_install.html 
-
-### Django
+## Django Description
 Django is a tool for creating websites with python.  It has a lot of cool features and forces you to work in an MVC design pattern.  Their instructions are here https://docs.djangoproject.com/en/1.8/howto/windows/
 Go to https://www.djangoproject.com/download/ and download the latest release tar file
 Hopefully you have something that can extract tar files, if not get 7-ZIP
@@ -22,18 +12,6 @@ Open a command window in the folder you just extracted
 Neat trick, if you open the folder in explorer, you can go to the address bar, type cmd, and hit enter, and it will open the prompt in that folder
 Type into the prompt “setup.py install” (without quotes)
 If it says something like it can’t find python or it doesn’t know how to run it, go to the “Fixing Path” section, then come back here and try again
-
-### Fixing your PATH
-In somebodies infinite wisdom, when you install python it does not update your path to point to the Scripts folder, which is pretty important if you want to do anything but “Hello World”  We will have to update your system path, which requires admin privileges, and you have the potential of f-ing up.  I will be talking in terms of Windows 7, but I imagine it isn’t too different for 8 or 10.  Worst case, google how to update environment variables.
-
-Open up explorer, and navigate to “Computer”
-Right click in empty space, and select “Properties”
-Click on “Advanced System Settings”, then “Environment Variables”
-You should see a window like this.  Go to the “Path” variable, and click edit
-You want to make sure that both “C:\<wherever python is>/” and “C:\<wherever python is>\Scripts” are in there.  Make sure that you don’t delete all the other garbage in there, that would probably wreck some havoc.  When you add the path, you delimiter them with a semicolon, like <everything that was there before>;C:\Python27;C:\Python2\Scripts;
-Whenever you change envvars, you have to close any consoles you have open and reopen them.  There have been times at work where I have had to rage-logged-off for them to take effect.
-Close anything related to this.  The same thing happens with eclipse, shut it down and start it back up
-
 
 You should not (maybe) have everything you need installed.
 
