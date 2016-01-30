@@ -15,6 +15,17 @@ If it says something like it can’t find python or it doesn’t know how to run
 
 You should now (maybe) have everything you need installed.
 
+NOTE: You might see the following errors which can be ignored...
+    Extracting Django-1.9.1-py2.7.egg to c:\python27\lib\site-packages
+      File "c:\python27\lib\site-packages\Django-1.9.1-py2.7.egg\django\conf\app_template\apps.py", line 1
+        {{ unicode_literals }}from django.apps import AppConfig
+                             ^
+    SyntaxError: invalid syntax
+
+      File "c:\python27\lib\site-packages\Django-1.9.1-py2.7.egg\django\conf\app_template\models.py", line 1
+        {{ unicode_literals }}from django.db import models
+                             ^
+    SyntaxError: invalid syntax
 
 ## Running the example
 I recommend going through the Django tutorials to learn about what is going on in the background before diving headfirst into the ocean.  But if you feel like it, I created an exampleand pushed it to GitHub.  The example is loosly based on the tutorial with different table names and a different app name.  If you get to the admin section, I set up an account.  Username: snobot_sw, password: team174rocks.  Note: this is also the password (maybe some caps in there) for our SW team’s email address arcticwarriors174.software@gmail.com 
