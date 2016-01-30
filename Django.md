@@ -16,6 +16,7 @@ If it says something like it can’t find python or it doesn’t know how to run
 You should now (maybe) have everything you need installed.
 
 NOTE: You might see the following errors which can be ignored...
+
     Extracting Django-1.9.1-py2.7.egg to c:\python27\lib\site-packages
       File "c:\python27\lib\site-packages\Django-1.9.1-py2.7.egg\django\conf\app_template\apps.py", line 1
         {{ unicode_literals }}from django.apps import AppConfig
