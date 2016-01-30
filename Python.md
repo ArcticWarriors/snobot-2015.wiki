@@ -29,6 +29,8 @@ This method may complain that you are missing the windows compiler.  It should p
 
 The more old-school way to do this, is to download the source code, and use the given setup script to install the plugins.  Most sites have a .zip file, or a .tar.gz file that you can download and extract.  If you open a command window in there, and run (without quotes) "setup.py install"  The tool will install
 
+NOTE: You will probably need to install "Microsoft Visual C++ Compiler for Python 2.7" for the install tools to work.  So if you get errors go to the site the error message says to download and install the required files.  (i.e. http://aka.ms/vcpython27)
+
 ## Python Tools
 
 ### PyDev
