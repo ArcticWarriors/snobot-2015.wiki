@@ -13,7 +13,7 @@ Neat trick, if you open the folder in explorer, you can go to the address bar, t
 Type into the prompt “setup.py install” (without quotes)
 If it says something like it can’t find python or it doesn’t know how to run it, go to the “Fixing Path” section, then come back here and try again
 
-You should not (maybe) have everything you need installed.
+You should now (maybe) have everything you need installed.
 
 
 ## Running the example
